@@ -13,14 +13,14 @@ A web-based UI for [OpenCode](https://opencode.ai), the AI coding agent. This po
 The easiest way to run OpenCode Portal is using bunx:
 
 ```bash
-# Navigate to your project directory
+# Navigate to your OpenCode Portal project directory
 cd /path/to/your/project
 
 # Run OpenCode Portal
 bunx openportal
 ```
 
-> **Note**: OpenPortal works best when paired with Bun. Node.js may have some rough edges.
+> **Note**: OpenPortal works best when paired with Bun. Node.js may have some rough edges, so Bun is recommended for the best experience.
 
 This will:
 
@@ -30,12 +30,12 @@ This will:
 
 ### Installation
 
-You can also install globally:
+You can also install OpenCode Portal globally:
 
 ```bash
 bun install -g openportal
 
-# Then run in any project directory
+# Then run from any project directory
 openportal
 ```
 
@@ -106,7 +106,7 @@ This portal is designed for remote access to your OpenCode instance. Deploy the 
 
 **Example setup:**
 
-```
+```text
 [Your Phone] ---(Tailscale)---> [VPS running Portal + OpenCode]
 ```
 
@@ -155,7 +155,7 @@ Contributions are welcome! Here's how you can help:
 ### Code Style
 
 - Use TypeScript for all new code
-- Follow the existing component patterns in `apps/web/src/components/`
+- Follow the existing component patterns in [`apps/web/src/components/`](apps/web/src/components/)
 - Use Tailwind CSS for styling
 - Maintain consistent naming conventions
 - Add proper TypeScript types
